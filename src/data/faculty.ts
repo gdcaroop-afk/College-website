@@ -5,7 +5,7 @@
 import principalPhoto from '@/assets/Principle Khurram Shezad.png'
 import vicePrincipalPhoto from '@/assets/Vice Pricciple Prof Interzar.png'
 import shabbirPhoto from '@/assets/Prof Shabbir Ahmad.png'
-import naveedPhoto from '@/assets/Prof Naveed Ahmad BS coordinator (3).png'
+import naveedPhoto from '@/assets/Prof Naveed Ahmad.png'
 import anwarPhoto from '@/assets/Prof Anwar.png'
 import usmanPhoto from '@/assets/Prof Usman.png'
 import raufPhoto from '@/assets/Prof Abdul Rauf (Statistics).png'
@@ -145,22 +145,22 @@ export const facultyMembers: FacultyMember[] = [
     id: 'naveed-ahmad',
     name: 'Naveed Ahmad',
     titlePrefix: '',
-    designation: 'Lecturer - Biology & BS Coordinator',
-    department: 'Biology',
-    qualification: 'MS/M.Phil Zoology (VU)',
+    designation: 'HOD - Computer Science Department',
+    department: 'Computer Science',
+    qualification: 'MS/M.Phil Computer Science (VU)',
     experience: '10 Years',
-    email: ['naveed.ahmad@ggca-grw.edu.pk', 'coordinater.ssio@ggca-grw.edu.pk'],
+    email: 'hod.cs@ggca-grw.edu.pk',
     bps: 'BPS-17',
     employmentType: 'Regular',
     tier: 'faculty',
     photo: naveedPhoto,
-    bio: 'Naveed Ahmad brings 10 years of teaching experience and advanced academic training in Zoology to the science faculty. His approach focuses on helping students understand biological concepts through clear explanation, conceptual learning, and practical understanding. His academic background supports students studying Biology and related areas of life sciences.',
+    bio: 'Naveed Ahmad is the Head of the Computer Science Department and brings 10 years of teaching experience along with advanced academic training in Computer Science. His approach focuses on helping students understand computing concepts through clear explanation, conceptual learning, and practical work. He supports students in building a strong foundation in Computer Science.',
     areasOfStrength: [
-      'Biology',
-      'Zoology',
-      'Life Sciences',
-      'Scientific Learning',
+      'Computer Science',
+      'Programming Fundamentals',
+      'Computing Concepts',
       'Practical & Conceptual Education',
+      'Academic Leadership',
     ],
     institutions: [
       { shortName: 'VU', fullName: 'Virtual University of Pakistan', color: 'indigo' },
@@ -195,17 +195,20 @@ export const facultyMembers: FacultyMember[] = [
     id: 'abdul-rauf',
     name: 'Abdul Rauf',
     titlePrefix: '',
-    designation: 'Lecturer - Statistics',
+    designation: 'HOD - Statistics Department',
     department: 'Statistics',
     qualification: 'MS/M.Phil Statistics (QAU)',
     experience: '13 Years',
-    email: 'quaidian84@gmail.com',
+    email: 'abdul.rauf@ggca-grw.edu.pk',
     bps: 'BPS-17',
     employmentType: 'Regular',
     tier: 'faculty',
     photo: raufPhoto,
-    bio: "Abdul Rauf is a Statistics lecturer with 13 years of teaching experience and an M.Phil. in Statistics from Quaid-i-Azam University. He focuses on developing students' understanding of statistical concepts, quantitative reasoning, analytical thinking, and problem-solving.",
+    bio: "Abdul Rauf is the Head of the Statistics Department, with 13 years of teaching experience and an M.Phil. in Statistics from Quaid-i-Azam University. His areas of expertise are Machine Learning, Deep Learning, and Data Science. He focuses on developing students' understanding of statistical concepts, quantitative reasoning, analytical thinking, and problem-solving.",
     areasOfStrength: [
+      'Machine Learning',
+      'Deep Learning',
+      'Data Science',
       'Statistics',
       'Quantitative Analysis',
       'Data Interpretation',
@@ -325,7 +328,7 @@ export const departments: string[] = [
   'Academic Leadership',
   'Physics',
   'English',
-  'Biology',
+  'Computer Science',
   'Education',
   'Commerce',
   'Statistics',

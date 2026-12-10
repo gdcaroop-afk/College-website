@@ -23,7 +23,7 @@ export const Route = createFileRoute('/faculty')({
       {
         name: 'description',
         content:
-          'Meet the experienced, highly qualified faculty members at Govt. Graduate College Aroop, Gujranwala across Physics, English, Biology, Education, Commerce, Statistics, and Information Management.',
+          'Meet the experienced, highly qualified faculty members at Govt. Graduate College Aroop, Gujranwala across Physics, English, Computer Science, Education, Commerce, Statistics, and Information Management.',
       },
     ],
   }),
@@ -82,7 +82,7 @@ function FacultyPage() {
             Inspiring Minds. Building Futures.
           </p>
           <p className="text-muted-foreground mx-auto mt-3 max-w-3xl text-center text-xs leading-relaxed sm:text-sm">
-            At {site.name}, we believe that quality education begins with dedicated, knowledgeable, and experienced faculty. Our academic team brings together highly qualified educators and professionals who are committed to creating an engaging learning environment across Physics, English, Biology, Education, Commerce, Statistics, and Information Management.
+            At {site.name}, we believe that quality education begins with dedicated, knowledgeable, and experienced faculty. Our academic team brings together highly qualified educators and professionals who are committed to creating an engaging learning environment across Physics, English, Computer Science, Education, Commerce, Statistics, and Information Management.
           </p>
         </div>
       </section>
